@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "name": "ໜ້າຫຼັກ",
+    "name_en": "Main Page",
+    "url": "home",
+    "icon": "fas fa-home",
+    "sts":1,
+    "children": []
+  },
+   {
+    "id": 2,
+    "name": "ກວດສອບການໃຊ້ສິດ",
+    "name_en": "Check Personal Claim",
+    "url": "insurance/check",
+    "icon": "fa-solid fa-user-shield",
+     "sts": 1,
+    "children": []
+  },
+ {
+    "id": 3,
+    "name": "ຍອດທີ່ປິ່ນປົວໃໝ່",
+    "name_en": "New Claim",
+    "url": "treat-new",
+    "icon": "fa-solid fa-stethoscope",
+     "sts": 1,
+    "children": []
+  },
+     {
+    "id": 4,
+    "name": "ໂຮງໝໍໃນເຄືອຄ່າຍ",
+    "name_en": "Hospital Network",
+    "url": "report/track",
+    "icon": "fa-solid fa-book",
+     "sts": 1,
+    "children": []
+  },
+   {
+    "id": 5,
+    "name": "ໂຮງໝໍນອກເຄືອຄ່າຍ",
+    "name_en": "Hospital Non-Network",
+    "url": "report",
+    "icon": "fa-solid fa-book-medical",
+     "sts": 1,
+    "children": []
+  },
+   {
+    "id": 2,
+    "name": "ຂໍ້ມູນພະນັກງານ",
+    "name_en": "List Insured Person",
+    "url": "#",
+    "icon": "fa-solid fa-layer-group fs-4",
+     "sts": 2,
+    "children": [
+      {
+        "id": 1,
+        "mainId": 2,
+        "sumName": "ສັນຍາປະກັນໄພທັງໝົດ",
+        "sumName_en": "Total Insured Person",
+        "parth": "insurance"
+      },
+      {
+        "id": 2,
+        "mainId": 2,
+        "sumName": "ພະນັກງານລ່າອອກ",
+        "sumName_en": "Resigned Insured Person",
+        "parth": "insurance/out"
+      },
+      {
+        "id": 3,
+        "mainId": 2,
+        "sumName": "ສັນຍາໝົດຄວາມຄຸ້ມຄອງ",
+        "sumName_en": "Expire Insured Person",
+        "parth": "insurance/end"
+      }
+    ]
+}
+
+]
