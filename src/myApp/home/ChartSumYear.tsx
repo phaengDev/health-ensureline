@@ -12,7 +12,7 @@ interface Props {
 
 const ChartSumYear: React.FC<Props> = ({ data }) => {
   if (!data?.length) {
-    return <div className="text-center mt-5 fs-3">ບໍ່ມີຍອດຂາຍປະຈຳປີນີ້</div>;
+    return <div className="text-center d-flex justify-content-center align-items-center h-100 mt-5 fs-3 b-5 text-red">ບໍ່ມີຍອດຂາຍປະຈຳປີນີ້</div>;
   }
   // Prepare series and labels whenever `data` changes
   const series = useMemo(

@@ -112,7 +112,7 @@ const handleTabSelect = (key: any) => {
                             <Card className='border-0'>
                                 <Card.Body>
                                     <HStack>
-                                        <Avatar size="xl" src="../src/assets/logo/oac.png" />
+                                        <Avatar size="xl" src="../src/assets/logo/ensurenlin.jpeg" />
                                         <VStack spacing={2} className='ms-2'>
                                             <div className='fs-bold'>{t("Insured Persons Name")} : {data?.employ?.first_name} {data?.employ?.last_name}  </div>
                                             <div className='fs-bold'>{t("Phone")} : <span className='fn-serif'> {data?.employ?.mobile_tel} </span></div>

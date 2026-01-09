@@ -41,7 +41,7 @@ const Navbar: React.FC = () => {
                     src={
                       company?.com_logo
                         ? `${url}/company/${company?.com_logo}`
-                        : `../assets/img/logo/oac.png`
+                        : `../assets/img/logo/ensurenlin.jpeg`
                     }
                     alt="logo"
                   />

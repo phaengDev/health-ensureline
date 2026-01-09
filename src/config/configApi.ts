@@ -4,7 +4,7 @@
 //   };
 
 export const CONFIG = {
-    URLAPI: 'https://api-health.oac-insurance.com/api',
+    URLAPI: 'https://api-health.ensureline.com/api',
     apiKey: 'your-api-key',
   };
   

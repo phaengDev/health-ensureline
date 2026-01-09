@@ -72,7 +72,7 @@ const Header: React.FC = () => {
 	return (
 		<div id="header" className="app-header">
 			<div className="navbar-header">
-				<a href="/home" className="navbar-brand text-white"><img src={company?.com_logo ? `${url}/company/${company?.com_logo}` : `../assets/img/logo/oac.png`} className="navbar-logo bg-white rounded-3" /> <b className="me-3px">Health</b> Insurance  </a>
+				<a href="/home" className="navbar-brand text-white"><img src={company?.com_logo ? `${url}/company/${company?.com_logo}` : `../assets/img/logo/ensurenlin.jpeg`} className="navbar-logo bg-white rounded-3" /> <b className="me-3px">Health</b> Insurance  </a>
 				<button type="button" className="navbar-mobile-toggler" data-toggle="app-sidebar-mobile">
 					<span className="icon-bar"></span>
 					<span className="icon-bar"></span>
